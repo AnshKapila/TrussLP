@@ -1,0 +1,6 @@
+# TRUSS launch website robots.txt
+# Replace [PLACEHOLDER: https://your-truss-domain.com] with the live production domain before launch.
+User-agent: *
+Allow: /
+
+Sitemap: https://truss-placeholder.example/sitemap.xml

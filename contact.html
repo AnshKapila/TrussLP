@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — TRUSS</title>
+    <meta
+      name="description"
+      content="Get in touch with the TRUSS team for event professional support, partnerships, or press inquiries."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TRUSS" />
+    <meta property="og:title" content="Contact — TRUSS" />
+    <meta
+      property="og:description"
+      content="Contact the TRUSS team for support, partnerships, or press inquiries."
+    />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+  </head>
+  <body class="page-light">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="wordmark" aria-label="TRUSS home">TRUSS</a>
+        <nav class="desktop-nav" aria-label="Primary">
+          <a href="./index.html#benefits">Benefits</a>
+          <a href="./index.html#how-it-works">How It Works</a>
+          <a href="./index.html#who-it-is-for">Who It's For</a>
+          <a href="./index.html#faq">FAQ</a>
+        </nav>
+        <div class="header-actions">
+          <!-- TODO: Replace href="#" with campaign-tagged Google Play URL -->
+          <a href="#" class="btn-primary btn-header-cta" data-play-link>Google Play</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            data-menu-toggle
+          >
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true" data-mobile-drawer>
+      <nav aria-label="Mobile navigation">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./delete-account.html">Delete Account</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+      <p class="mobile-drawer-meta">Built behind the scenes.</p>
+    </div>
+
+    <main id="main-content">
+      <section class="subpage-hero">
+        <div class="container-narrow">
+          <p class="section-kicker">
+            <svg class="truss-triangle-mark" viewBox="0 0 10 9" fill="none" aria-hidden="true">
+              <polygon points="5,0 10,9 0,9" fill="#F25C5C" />
+            </svg>
+            <span>Get In Touch</span>
+          </p>
+          <h1 class="subpage-title">Contact TRUSS</h1>
+          <p class="subpage-meta">
+            Questions about TRUSS, agency partnerships, campus communities, or support.
+          </p>
+        </div>
+      </section>
+
+      <section class="subpage-body">
+        <div class="container-narrow">
+          <dl class="info-grid" aria-label="TRUSS contact details">
+            <div class="info-pair">
+              <dt>General &amp; Member Support</dt>
+              <dd>[PLACEHOLDER: support@domain.com]</dd>
+            </div>
+            <div class="info-pair">
+              <dt>Press &amp; Partnerships</dt>
+              <dd>[PLACEHOLDER: press@domain.com]</dd>
+            </div>
+            <div class="info-pair">
+              <dt>Developer / Legal Entity</dt>
+              <dd>[PLACEHOLDER: Developer Legal Name]</dd>
+            </div>
+            <div class="info-pair">
+              <dt>Registered Address</dt>
+              <dd>[PLACEHOLDER: Street, City, Postal Code, Country]</dd>
+            </div>
+          </dl>
+
+          <div class="prose">
+            <p>
+              Need to delete your TRUSS account or personal data? Use our dedicated <a href="./delete-account.html">Delete Account page</a> for faster processing.
+            </p>
+          </div>
+
+          <div class="form-card">
+            <h2 class="form-card-title">Send a Message</h2>
+            <p class="form-card-subtitle">
+              Placeholder form action — connect to your production inbox or support desk before launch.
+            </p>
+
+            <!-- TODO: Replace action="#" with live contact form handler before launch -->
+            <form class="truss-form" action="#" method="post" novalidate data-truss-form="contact">
+              <div class="form-field">
+                <label class="form-label" for="contact-name">Your name</label>
+                <input
+                  class="form-input"
+                  id="contact-name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="Full name"
+                  required
+                />
+                <span class="form-error" data-error-for="contact-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contact-email">Email address</label>
+                <input
+                  class="form-input"
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  required
+                />
+                <span class="form-error" data-error-for="contact-email" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contact-topic">Topic</label>
+                <select class="form-select" id="contact-topic" name="topic" required>
+                  <option value="support">App support</option>
+                  <option value="partnerships">Event agency or campus partnership</option>
+                  <option value="press">Press &amp; media</option>
+                  <option value="other">Other inquiry</option>
+                </select>
+                <span class="form-error" data-error-for="contact-topic" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contact-message">Message</label>
+                <textarea
+                  class="form-textarea"
+                  id="contact-message"
+                  name="message"
+                  placeholder="How can we help?"
+                  required
+                ></textarea>
+                <span class="form-error" data-error-for="contact-message" aria-live="polite"></span>
+              </div>
+
+              <div>
+                <button type="submit" class="btn-primary">Send message</button>
+              </div>
+
+              <div class="form-status" role="status" aria-live="polite" hidden data-form-status></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="./index.html" class="wordmark">TRUSS</a>
+            <p class="footer-tagline">Built behind the scenes.</p>
+          </div>
+          <div class="footer-nav-group">
+            <h2 class="footer-heading">Explore</h2>
+            <ul class="footer-links">
+              <li><a href="./index.html#benefits">Benefits</a></li>
+              <li><a href="./index.html#how-it-works">How It Works</a></li>
+              <li><a href="./index.html#who-it-is-for">Who It's For</a></li>
+              <li><a href="./index.html#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-group">
+            <h2 class="footer-heading">Legal &amp; Support</h2>
+            <ul class="footer-links">
+              <li><a href="./privacy.html">Privacy Policy</a></li>
+              <li><a href="./terms.html">Terms of Service</a></li>
+              <li><a href="./delete-account.html">Delete Account</a></li>
+              <li><a href="./contact.html" aria-current="page">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© [PLACEHOLDER: Year] [PLACEHOLDER: Developer Legal Name]. All rights reserved.</p>
+          <p>Google Play and the Google Play logo are trademarks of Google LLC.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/assets/js/main.js" defer></script>
+  </body>
+</html>

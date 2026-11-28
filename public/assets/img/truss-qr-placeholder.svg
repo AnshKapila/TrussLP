@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <rect width="120" height="120" fill="#FFFFFF"/>
+  <!-- Top-left finder -->
+  <rect x="8" y="8" width="32" height="32" stroke="#0B0B0C" stroke-width="6"/>
+  <rect x="18" y="18" width="12" height="12" fill="#0B0B0C"/>
+  <!-- Top-right finder -->
+  <rect x="80" y="8" width="32" height="32" stroke="#0B0B0C" stroke-width="6"/>
+  <rect x="90" y="18" width="12" height="12" fill="#0B0B0C"/>
+  <!-- Bottom-left finder -->
+  <rect x="8" y="80" width="32" height="32" stroke="#0B0B0C" stroke-width="6"/>
+  <rect x="18" y="90" width="12" height="12" fill="#0B0B0C"/>
+  <!-- Placeholder geometric QR modules -->
+  <rect x="50" y="8" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="62" y="8" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="56" y="16" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="50" y="26" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="64" y="26" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="8" y="50" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="20" y="50" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="32" y="50" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="14" y="62" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="26" y="62" width="6" height="6" fill="#0B0B0C"/>
+  <!-- Center geometric triangle placeholder marker -->
+  <rect x="46" y="46" width="28" height="28" fill="#0B0B0C"/>
+  <polygon points="60,52 69,67 51,67" fill="#C81E1E"/>
+  <rect x="82" y="50" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="94" y="50" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="106" y="50" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="88" y="62" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="100" y="62" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="50" y="82" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="62" y="82" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="76" y="82" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="90" y="82" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="104" y="82" width="8" height="8" fill="#0B0B0C"/>
+  <rect x="56" y="94" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="70" y="94" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="84" y="94" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="98" y="96" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="50" y="106" width="8" height="6" fill="#0B0B0C"/>
+  <rect x="64" y="106" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="78" y="106" width="6" height="6" fill="#0B0B0C"/>
+  <rect x="92" y="106" width="8" height="6" fill="#0B0B0C"/>
+  <rect x="106" y="106" width="6" height="6" fill="#0B0B0C"/>
+</svg>

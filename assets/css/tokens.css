@@ -1,0 +1,102 @@
+/* ==========================================================================
+   TRUSS Design Tokens (Placeholder Brand System — Palette-Swappable)
+   Edit values here to update colors, typography, and spacing site-wide.
+   ========================================================================== */
+
+:root {
+  /* Color Palette — Near-Black, Crisp White, One Red Accent */
+  --color-bg-dark: #0b0b0c;
+  --color-surface-dark: #141417;
+  --color-surface-dark-elevated: #1c1c21;
+  --color-border-dark: #2a2a31;
+  --color-border-dark-subtle: #1e1e24;
+  --color-text-on-dark: #f7f7f8;
+  --color-muted-on-dark: #b4b4bc;
+
+  --color-bg-light: #ffffff;
+  --color-surface-light: #f4f4f6;
+  --color-border-light: #dcdce2;
+  --color-border-light-subtle: #ebebef;
+  --color-text-on-light: #0b0b0c;
+  --color-muted-on-light: #4a4a52;
+
+  /* Single Red Accent (WCAG AA verified on both dark and light surfaces) */
+  --color-accent: #c81e1e;
+  --color-accent-hover: #a81717;
+  --color-accent-on-dark: #f25c5c;
+  --color-accent-on-light: #b91c1c;
+  --color-accent-subtle-dark: rgba(200, 30, 30, 0.14);
+  --color-accent-subtle-light: rgba(200, 30, 30, 0.08);
+  --color-text-on-accent: #ffffff;
+
+  /* Semantic Feedback (always paired with explicit text/icon) */
+  --color-success-on-light: #166534;
+  --color-success-bg-light: #f0fdf4;
+  --color-success-border-light: #bbf7d0;
+  --color-error-on-light: #991b1b;
+  --color-error-bg-light: #fef2f2;
+  --color-error-border-light: #fecaca;
+
+  /* Typography */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.375rem;     /* 22px */
+  --text-2xl: clamp(1.5rem, 3vw, 2.25rem);
+  --text-3xl: clamp(2rem, 4.2vw, 3.375rem);
+
+  --leading-tight: 1.08;
+  --leading-snug: 1.25;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.68;
+
+  --tracking-tight: -0.03em;
+  --tracking-snug: -0.015em;
+  --tracking-wordmark: 0.08em;
+
+  /* Spacing Scale (4px baseline) */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+
+  /* Layout & Geometry */
+  --container-max: 72rem;       /* 1152px */
+  --container-narrow: 48rem;    /* 768px */
+  --gutter-mobile: var(--space-5);
+  --gutter-desktop: var(--space-8);
+  --header-height-mobile: 3.75rem;  /* 60px (<15% of mobile viewport) */
+  --header-height-desktop: 4.5rem;  /* 72px */
+
+  /* Sharp Geometric Radii */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-phone: 26px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+
+  /* Z-Index Layers */
+  --z-header: 40;
+  --z-drawer: 50;
+  --z-toast: 60;
+}

@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Truss: portfolio and Crew app for event professionals</title>
+    <meta
+      name="description"
+      content="TRUSS is the mobile app where event professionals build a verified portfolio and a trusted Crew of people they work with. Built behind the scenes."
+    />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TRUSS" />
+    <meta property="og:title" content="Truss: portfolio and Crew app for event professionals" />
+    <meta
+      property="og:description"
+      content="Build a verified event portfolio and grow your Crew of trusted collaborators on TRUSS. Built behind the scenes."
+    />
+    <meta property="og:url" content="https://truss-placeholder.example/" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Truss: portfolio and Crew app for event professionals" />
+    <meta
+      name="twitter:description"
+      content="Build a verified event portfolio and grow your Crew of trusted collaborators on TRUSS. Built behind the scenes."
+    />
+
+    <!-- Typography (Inter via Google Fonts, controlled via --font-sans token) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+
+    <!-- Structured Data (Schema.org MobileApplication) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "TRUSS",
+        "operatingSystem": "ANDROID",
+        "applicationCategory": "BusinessApplication",
+        "description": "Mobile app where event professionals build a verified portfolio and a Crew of people they work with.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "[PLACEHOLDER: Developer Legal Name]"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ====================================================================
+         1. HEADER (Wordmark, concise links, single Google Play CTA)
+         ==================================================================== -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="wordmark" aria-label="TRUSS home">TRUSS</a>
+
+        <nav class="desktop-nav" aria-label="Primary">
+          <a href="#benefits">Benefits</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#who-it-is-for">Who It's For</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="header-actions">
+          <!-- TODO: Replace href="#" with campaign-tagged Google Play URL (e.g., ?utm_source=website&utm_medium=header&utm_campaign=launch) -->
+          <a href="#" class="btn-primary btn-header-cta" data-play-link>
+            Google Play
+          </a>
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            data-menu-toggle
+          >
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true" data-mobile-drawer>
+      <nav aria-label="Mobile navigation">
+        <a href="#benefits">Benefits</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#who-it-is-for">Who It's For</a>
+        <a href="#proof">Proof</a>
+        <a href="#faq">FAQ</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+      <p class="mobile-drawer-meta">Built behind the scenes. [Free to join: confirm with client]</p>
+    </div>
+
+    <main id="main-content">
+      <!-- ==================================================================
+           2. HERO (Dark backstage canvas, headline, subhead, Play badge,
+              desktop QR code, annotated Portfolio/Verified/Crew wireframe)
+           ================================================================== -->
+      <section class="hero section-dark" aria-labelledby="hero-heading">
+        <!-- Geometric Truss Structural Backdrop -->
+        <svg class="hero-truss-bg" viewBox="0 0 1280 560" preserveAspectRatio="none" fill="none" aria-hidden="true">
+          <path d="M0 44H1280M0 108H1280" stroke="#2A2A31" stroke-width="1" />
+          <path d="M0 108L64 44L128 108L192 44L256 108L320 44L384 108L448 44L512 108L576 44L640 108L704 44L768 108L832 44L896 108L960 44L1024 108L1088 44L1152 108L1216 44L1280 108" stroke="#232329" stroke-width="1" />
+          <polygon points="1088,44 1152,108 1216,44" fill="#C81E1E" fill-opacity="0.12" />
+        </svg>
+
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="hero-tagline">
+              <svg class="truss-triangle-mark" viewBox="0 0 10 9" fill="none" aria-hidden="true">
+                <polygon points="5,0 10,9 0,9" fill="#F25C5C" />
+              </svg>
+              <span>Built behind the scenes.</span>
+            </p>
+
+            <h1 id="hero-heading" class="hero-title">
+              The verified portfolio and Crew app for <span class="hero-title-accent">event professionals.</span>
+            </h1>
+
+            <p class="hero-subhead">
+              A dedicated home where planners, designers, photographers, technicians, crew, and students grow through verified work.
+            </p>
+
+            <div class="hero-cta-group">
+              <!-- TODO: Replace href="#" with campaign-tagged Google Play URL (e.g., ?utm_source=website&utm_medium=hero_badge&utm_campaign=launch) -->
+              <a
+                href="#"
+                class="play-badge"
+                aria-label="Get TRUSS on Google Play"
+                data-play-link
+              >
+                <img
+                  src="/assets/img/google-play-mark.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  class="play-badge-icon"
+                  aria-hidden="true"
+                />
+                <span class="play-badge-text">
+                  <span class="play-badge-eyebrow">GET IT ON</span>
+                  <span class="play-badge-store">Google Play</span>
+                </span>
+              </a>
+
+              <!-- Desktop-Only QR Code -->
+              <div class="qr-card" aria-label="Scan QR code to open TRUSS on Google Play">
+                <div class="qr-frame">
+                  <img
+                    src="/assets/img/truss-qr-placeholder.svg"
+                    alt="Placeholder QR code to download TRUSS on Google Play"
+                    width="48"
+                    height="48"
+                  />
+                </div>
+                <div class="qr-copy">
+                  <span class="qr-title">Scan on Android</span>
+                  <span class="qr-caption">[PLACEHOLDER QR — swap at launch]</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="hero-pricing-note">[Free to join: confirm with client]</p>
+          </div>
+
+          <!-- Phone Mockup Placeholder: Annotated Wireframe -->
+          <figure class="hero-visual">
+            <div
+              class="phone-frame"
+              role="img"
+              aria-label="TRUSS mobile app wireframe showing an event professional profile with verified status, portfolio projects, and Crew list using placeholder content"
+            >
+              <div class="phone-screen">
+                <div class="phone-topbar">
+                  <span class="phone-brand">TRUSS</span>
+                  <span class="phone-wire-note">Wireframe · [PLACEHOLDER]</span>
+                </div>
+
+                <!-- Profile + Verified Status -->
+                <div class="wire-profile">
+                  <div class="wire-avatar" aria-hidden="true">
+                    <svg width="20" height="18" viewBox="0 0 20 18" fill="none">
+                      <polygon points="10,1 19,17 1,17" stroke="#B4B4BC" stroke-width="1.4" />
+                    </svg>
+                  </div>
+                  <div class="wire-profile-info">
+                    <div class="wire-name-row">
+                      <span class="wire-name">[PLACEHOLDER: Name]</span>
+                      <span class="wire-verified-flag">
+                        <svg width="10" height="9" viewBox="0 0 10 9" fill="none" aria-hidden="true">
+                          <polygon points="5,0 10,9 0,9" fill="#F25C5C" />
+                        </svg>
+                        Verified
+                      </span>
+                    </div>
+                    <span class="wire-role">[PLACEHOLDER: Discipline] · [PLACEHOLDER: City]</span>
+                  </div>
+                </div>
+
+                <!-- Portfolio Block -->
+                <div class="wire-block">
+                  <div class="wire-block-header">
+                    <span class="wire-block-title">Portfolio</span>
+                    <span class="wire-block-meta">Verified credits</span>
+                  </div>
+                  <div class="wire-project-list">
+                    <div class="wire-project-row">
+                      <div class="wire-thumb" aria-hidden="true">
+                        <svg width="24" height="16" viewBox="0 0 24 16" fill="none">
+                          <path d="M1 15L8 3L15 15L22 3" stroke="#5A5A64" stroke-width="1.2" />
+                        </svg>
+                      </div>
+                      <div class="wire-project-copy">
+                        <span class="wire-project-name">[PLACEHOLDER: Event Project 01]</span>
+                        <span class="wire-project-sub">[PLACEHOLDER: Role] · Verified credit</span>
+                      </div>
+                    </div>
+                    <div class="wire-project-row">
+                      <div class="wire-thumb" aria-hidden="true">
+                        <svg width="24" height="16" viewBox="0 0 24 16" fill="none">
+                          <path d="M1 15L8 3L15 15L22 3" stroke="#5A5A64" stroke-width="1.2" />
+                        </svg>
+                      </div>
+                      <div class="wire-project-copy">
+                        <span class="wire-project-name">[PLACEHOLDER: Event Project 02]</span>
+                        <span class="wire-project-sub">[PLACEHOLDER: Role] · Verified credit</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Crew Block -->
+                <div class="wire-block">
+                  <div class="wire-block-header">
+                    <span class="wire-block-title">Crew</span>
+                    <span class="wire-block-meta">Worked together</span>
+                  </div>
+                  <div class="wire-crew-list">
+                    <div class="wire-crew-row">
+                      <span class="wire-crew-person">[PLACEHOLDER: Collaborator 01]</span>
+                      <span class="wire-crew-discipline">Lighting &amp; AV</span>
+                    </div>
+                    <div class="wire-crew-row">
+                      <span class="wire-crew-person">[PLACEHOLDER: Collaborator 02]</span>
+                      <span class="wire-crew-discipline">Production</span>
+                    </div>
+                    <div class="wire-crew-row">
+                      <span class="wire-crew-person">[PLACEHOLDER: Collaborator 03]</span>
+                      <span class="wire-crew-discipline">Photography</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption class="phone-caption">
+              App screen placeholder — replace with final Android capture before launch.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           3. ONE-SENTENCE PROBLEM STRIP
+           ================================================================== -->
+      <section class="problem-strip" aria-label="The problem TRUSS solves">
+        <div class="container problem-strip-inner">
+          <svg class="truss-triangle-mark problem-marker" viewBox="0 0 10 9" fill="none" aria-hidden="true">
+            <polygon points="5,0 10,9 0,9" fill="#F25C5C" />
+          </svg>
+          <p class="problem-statement">
+            Your best work happens behind the scenes—yet real event credits, portfolios, and trusted collaborators stay scattered across group chats, drive folders, and disappearing feeds.
+          </p>
+        </div>
+      </section>
+
+      <!-- Geometric Truss Divider -->
+      <div class="truss-rule section-light" aria-hidden="true">
+        <svg viewBox="0 0 1280 18" preserveAspectRatio="none" fill="none">
+          <path d="M0 1H1280M0 17H1280" stroke="#DCDCE2" stroke-width="1" />
+          <path d="M0 17L18 1L36 17L54 1L72 17L90 1L108 17L126 1L144 17L162 1L180 17L198 1L216 17L234 1L252 17L270 1L288 17L306 1L324 17L342 1L360 17L378 1L396 17L414 1L432 17L450 1L468 17L486 1L504 17L522 1L540 17L558 1L576 17L594 1L612 17L630 1L648 17L666 1L684 17L702 1L720 17L738 1L756 17L774 1L792 17L810 1L828 17L846 1L864 17L882 1L900 17L918 1L936 17L954 1L972 17L990 1L1008 17L1026 1L1044 17L1062 1L1080 17L1098 1L1116 17L1134 1L1152 17L1170 1L1188 17L1206 1L1224 17L1242 1L1260 17L1280 1" stroke="#E6E6EC" stroke-width="1" />
+        </svg>
+      </div>
+
+      <!-- ==================================================================
+           4. THREE BENEFITS (Portfolio, Verified, Crew — Light Section)
+           ================================================================== -->
+      <section id="benefits" class="section-light section-pad" aria-labelledby="benefits-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">
+              <svg class="truss-triangle-mark" viewBox="0 0 10 9" fill="none" aria-hidden="true">
+                <polygon points="5,0 10,9 0,9" fill="#B91C1C" />
+              </svg>
+              <span>Why TRUSS</span>
+            </p>
+            <h2 id="benefits-heading" class="section-title">
+              Built for how event careers actually grow.
+            </h2>
+            <p class="section-lead">
+              More than an app—TRUSS turns every show, wedding, conference, and live production into lasting proof of your craft.
+            </p>
+          </div>
+
+          <div class="benefits-grid">
+            <article class="benefit-card benefit-card-featured">
+              <div>
+                <div class="benefit-top">
+                  <span class="benefit-index tabular">01</span>
+                  <svg width="20" height="16" viewBox="0 0 20 16" fill="none" aria-hidden="true">
+                    <polygon points="10,1 19,15 1,15" stroke="#0B0B0C" stroke-width="1.4" />
+                  </svg>
+                </div>
+                <div class="benefit-body">
+                  <h3 class="benefit-title">Portfolio</h3>
+                  <p class="benefit-desc">
+                    Present your live event work in one structured link—organized by project, role, and production scale instead of buried in social feeds or oversized PDFs.
+                  </p>
+                </div>
+              </div>
+              <p class="benefit-meta">Project-first pages · Role clarity · Shareable link</p>
+            </article>
+
+            <article class="benefit-card">
+              <div>
+                <div class="benefit-top">
+                  <span class="benefit-index tabular">02</span>
+                  <svg width="20" height="16" viewBox="0 0 20 16" fill="none" aria-hidden="true">
+                    <polygon points="10,1 19,15 1,15" stroke="#B91C1C" stroke-width="1.4" />
+                  </svg>
+                </div>
+                <div class="benefit-body">
+                  <h3 class="benefit-title">Verified</h3>
+                  <p class="benefit-desc">
+                    Back up your claims with credits confirmed by the people who were actually on site with you, giving agencies and clients real confidence when they hire.
+                  </p>
+                </div>
+              </div>
+              <p class="benefit-meta">Peer-confirmed credits · Real production proof</p>
+            </article>
+
+            <article class="benefit-card">
+              <div>
+                <div class="benefit-top">
+                  <span class="benefit-index tabular">03</span>
+                  <svg width="20" height="16" viewBox="0 0 20 16" fill="none" aria-hidden="true">
+                    <polygon points="10,1 19,15 1,15" stroke="#0B0B0C" stroke-width="1.4" />
+                  </svg>
+                </div>
+                <div class="benefit-body">
+                  <h3 class="benefit-title">Crew</h3>
+                  <p class="benefit-desc">
+                    Keep a living roster of the planners, designers, photographers, technicians, and crew you trust on the floor—so your network grows with every gig you finish.
+                  </p>
+                </div>
+              </div>
+              <p class="benefit-meta">Trusted collaborators · Cross-discipline roster</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           5. THREE-STEP HOW IT WORKS (Dark Section)
+           ================================================================== -->
+      <section id="how-it-works" class="section-dark section-pad" aria-labelledby="how-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">
+              <svg class="truss-triangle-mark" viewBox="0 0 10 9" fill="none" aria-hidden="true">
+                <polygon points="5,0 10,9 0,9" fill="#F25C5C" />
+              </svg>
+              <span>How It Works</span>
+            </p>
+            <h2 id="how-heading" class="section-title">
+              From your first gig to a verified reputation in three steps.
+            </h2>
+          </div>
+
+          <ol class="steps-list">
+            <li class="step-item">
+              <div class="step-header">
+                <span class="step-number tabular">01</span>
+                <span class="step-rule" aria-hidden="true"></span>
+              </div>
+              <h3 class="step-title">Sign up</h3>
+              <p class="step-desc">
+                Create your TRUSS profile, choose your event disciplines, and set the cities where you work.
+              </p>
+            </li>
+
+            <li class="step-item">
+              <div class="step-header">
+                <span class="step-number tabular">02</span>
+                <span class="step-rule" aria-hidden="true"></span>
+              </div>
+              <h3 class="step-title">Add your first project</h3>
+              <p class="step-desc">
+                Document an event you worked on with photos, your specific role, and the teammates who built it alongside you.
+              </p>
+            </li>
+
+            <li class="step-item">
+              <div class="step-header">
+                <span class="step-number tabular">03</span>
+                <span class="step-rule" aria-hidden="true"></span>
+              </div>
+              <h3 class="step-title">Get verified and share your link</h3>
+              <p class="step-desc">
+                Confirm credits with your Crew and share one verified TRUSS portfolio link with clients, producers, and agencies.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           6. WHO IT IS FOR (Nine Exact Categories + Students — Light Section)
+           ================================================================== -->
+      <section id="who-it-is-for" class="section-light section-pad" aria-labelledby="who-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">
+              <svg class="truss-triangle-mark" viewBox="0 0 10 9" fill="none" aria-hidden="true">
+                <polygon points="5,0 10,9 0,9" fill="#B91C1C" />
+              </svg>
+              <span>Who It Is For</span>
+            </p>
+            <h2 id="who-heading" class="section-title">
+              Nine disciplines. One shared floor.
+            </h2>
+            <p class="section-lead">
+              Every role that turns an empty venue into a live experience belongs on TRUSS.
+            </p>
+          </div>
+
+          <ul class="categories-grid">
+            <li class="category-item">
+              <span class="category-index tabular">01</span>
+              <h3 class="category-name">Event Planning and Management</h3>
+              <p class="category-roles">Producers, wedding planners, show callers, logistics leads, and operations managers.</p>
+            </li>
+            <li class="category-item">
+              <span class="category-index tabular">02</span>
+              <h3 class="category-name">Design and Decor</h3>
+              <p class="category-roles">Set designers, florists, spatial stylists, fabrication specialists, and scenographers.</p>
+            </li>
+            <li class="category-item">
+              <span class="category-index tabular">03</span>
+              <h3 class="category-name">Photography and Video</h3>
+              <p class="category-roles">Event photographers, cinematographers, editors, drone operators, and live-reel teams.</p>
+            </li>
+            <li class="category-item">
+              <span class="category-index tabular">04</span>
+              <h3 class="category-name">Makeup and Hair</h3>
+              <p class="category-roles">Bridal artists, editorial stylists, backstage grooming specialists, and hair teams.</p>
+            </li>
+            <li class="category-item">
+              <span class="category-index tabular">05</span>
+              <h3 class="category-name">Food and Beverage</h3>
+              <p class="category-roles">Caterers, culinary directors, bartending teams, coffee carts, and banquet service leads.</p>
+            </li>
+            <li class="category-item">
+              <span class="category-index tabular">06</span>
+              <h3 class="category-name">Technical and AV</h3>
+              <p class="category-roles">Sound engineers, lighting designers, LED technicians, riggers, and broadcast operators.</p>
+            </li>
+            <li class="category-item">
+              <span class="category-index tabular">07</span>
+              <h3 class="category-name">Entertainment and Talent</h3>
+              <p class="category-roles">Anchors, MCs, DJs, live musicians, performers, and artist managers.</p>
+            </li>
+            <li class="category-item">
+              <span class="category-index tabular">08</span>
+              <h3 class="category-name">Branding and Creative</h3>
+              <p class="category-roles">Experiential art directors, graphic designers, motion artists, and signage producers.</p>
+            </li>
+            <li class="category-item">
+              <span class="category-index tabular">09</span>
+              <h3 class="category-name">Event Crew and Staffing</h3>
+              <p class="category-roles">Stagehands, runners, hospitality staff, registration teams, and on-site coordinators.</p>
+            </li>
+          </ul>
+
+          <div class="students-note">
+            <h3 class="students-note-title">Students and newcomers welcome</h3>
+            <p class="students-note-body">
+              Studying event management, production, or design? Start logging campus festivals, internships, and assistant shifts so you graduate with verified experience and an active Crew.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           7. PROOF SECTION (Dark Section — Strictly [PLACEHOLDER] Slots)
+           ================================================================== -->
+      <section id="proof" class="section-dark section-pad" aria-labelledby="proof-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">
+              <svg class="truss-triangle-mark" viewBox="0 0 10 9" fill="none" aria-hidden="true">
+                <polygon points="5,0 10,9 0,9" fill="#F25C5C" />
+              </svg>
+              <span>Proof</span>
+            </p>
+            <h2 id="proof-heading" class="section-title">
+              Built with working event professionals.
+            </h2>
+            <p class="section-lead">
+              [PLACEHOLDER: Replace this section with verified beta metrics and attributable stories from founding TRUSS members prior to public launch.]
+            </p>
+          </div>
+
+          <div class="proof-metrics">
+            <div class="proof-metric-card">
+              <span class="proof-metric-value tabular">[PLACEHOLDER]</span>
+              <span class="proof-metric-label">[PLACEHOLDER: Verified event professionals metric &amp; timeframe]</span>
+            </div>
+            <div class="proof-metric-card">
+              <span class="proof-metric-value tabular">[PLACEHOLDER]</span>
+              <span class="proof-metric-label">[PLACEHOLDER: Verified projects logged metric &amp; context]</span>
+            </div>
+            <div class="proof-metric-card">
+              <span class="proof-metric-value tabular">[PLACEHOLDER]</span>
+              <span class="proof-metric-label">[PLACEHOLDER: Cities or Crew connections metric &amp; context]</span>
+            </div>
+          </div>
+
+          <div class="proof-quotes">
+            <blockquote class="proof-quote-card">
+              <p class="proof-quote-text">
+                “[PLACEHOLDER: Attributable quote from an event professional describing how they previously shared work, what changed with TRUSS, and the concrete outcome.]”
+              </p>
+              <footer class="proof-quote-author">
+                [PLACEHOLDER: Full Name] · [PLACEHOLDER: Role &amp; Discipline] · [PLACEHOLDER: City]
+              </footer>
+            </blockquote>
+
+            <blockquote class="proof-quote-card">
+              <p class="proof-quote-text">
+                “[PLACEHOLDER: Attributable quote from a second event discipline describing verified credits and keeping track of trusted Crew across shows.]”
+              </p>
+              <footer class="proof-quote-author">
+                [PLACEHOLDER: Full Name] · [PLACEHOLDER: Role &amp; Discipline] · [PLACEHOLDER: City]
+              </footer>
+            </blockquote>
+          </div>
+
+          <p class="placeholder-notice">
+            Note: No statistics, user counts, or testimonials are fabricated here. Populate only with confirmed, attributable data before launch.
+          </p>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           8. FAQ SECTION (Light Section — Collapsed by Default)
+           ================================================================== -->
+      <section id="faq" class="section-light section-pad" aria-labelledby="faq-heading">
+        <div class="container-narrow">
+          <div class="section-header">
+            <p class="section-kicker">
+              <svg class="truss-triangle-mark" viewBox="0 0 10 9" fill="none" aria-hidden="true">
+                <polygon points="5,0 10,9 0,9" fill="#B91C1C" />
+              </svg>
+              <span>FAQ</span>
+            </p>
+            <h2 id="faq-heading" class="section-title">
+              Common questions about TRUSS.
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item">
+              <h3>
+                <button
+                  type="button"
+                  class="faq-trigger"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-1"
+                  id="faq-btn-1"
+                  data-faq-trigger
+                >
+                  <span>What is TRUSS?</span>
+                  <svg class="faq-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                  </svg>
+                </button>
+              </h3>
+              <div id="faq-panel-1" class="faq-panel" role="region" aria-labelledby="faq-btn-1" hidden>
+                <p>
+                  TRUSS is a mobile app and career home for people who work in events. It lets you organize your live event work into a verified portfolio and maintain a Crew of trusted collaborators you have worked with on real productions.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button
+                  type="button"
+                  class="faq-trigger"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-2"
+                  id="faq-btn-2"
+                  data-faq-trigger
+                >
+                  <span>How does verification work?</span>
+                  <svg class="faq-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                  </svg>
+                </button>
+              </h3>
+              <div id="faq-panel-2" class="faq-panel" role="region" aria-labelledby="faq-btn-2" hidden>
+                <p>
+                  When you log a project on TRUSS, you tag the colleagues, planners, or teammates who worked on the same event. Once collaborators confirm your participation and role, your credit carries verified status on your portfolio.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button
+                  type="button"
+                  class="faq-trigger"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-3"
+                  id="faq-btn-3"
+                  data-faq-trigger
+                >
+                  <span>What is a Crew on TRUSS?</span>
+                  <svg class="faq-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                  </svg>
+                </button>
+              </h3>
+              <div id="faq-panel-3" class="faq-panel" role="region" aria-labelledby="faq-btn-3" hidden>
+                <p>
+                  Your Crew is your trusted working circle across event disciplines—people you have actually delivered shows with, not random social connections. It makes it simple to stay connected and pull together dependable teams for future gigs.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button
+                  type="button"
+                  class="faq-trigger"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-4"
+                  id="faq-btn-4"
+                  data-faq-trigger
+                >
+                  <span>How much does TRUSS cost?</span>
+                  <svg class="faq-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                  </svg>
+                </button>
+              </h3>
+              <div id="faq-panel-4" class="faq-panel" role="region" aria-labelledby="faq-btn-4" hidden>
+                <p>[Free to join: confirm with client]</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button
+                  type="button"
+                  class="faq-trigger"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-5"
+                  id="faq-btn-5"
+                  data-faq-trigger
+                >
+                  <span>Can students or freelancers just starting out use TRUSS?</span>
+                  <svg class="faq-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                  </svg>
+                </button>
+              </h3>
+              <div id="faq-panel-5" class="faq-panel" role="region" aria-labelledby="faq-btn-5" hidden>
+                <p>
+                  Yes. TRUSS is built for experienced specialists and newcomers alike—students, interns, and junior crew can document campus events, assistant shifts, and early freelance work to start building verified credits from day one.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button
+                  type="button"
+                  class="faq-trigger"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-6"
+                  id="faq-btn-6"
+                  data-faq-trigger
+                >
+                  <span>How do I delete my TRUSS account or data?</span>
+                  <svg class="faq-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                  </svg>
+                </button>
+              </h3>
+              <div id="faq-panel-6" class="faq-panel" role="region" aria-labelledby="faq-btn-6" hidden>
+                <p>
+                  You can request account and data deletion at any time—even without opening the app—via our <a href="./delete-account.html">Delete Account page</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           9. FINAL CTA (Dark Section — Single Primary Action)
+           ================================================================== -->
+      <section class="final-cta section-dark section-pad" aria-labelledby="final-cta-heading">
+        <div class="container">
+          <div class="final-cta-box">
+            <div class="final-cta-copy">
+              <p class="section-kicker">
+                <svg class="truss-triangle-mark" viewBox="0 0 10 9" fill="none" aria-hidden="true">
+                  <polygon points="5,0 10,9 0,9" fill="#F25C5C" />
+                </svg>
+                <span>Built behind the scenes.</span>
+              </p>
+              <h2 id="final-cta-heading" class="section-title">
+                Start building your verified event portfolio on TRUSS.
+              </h2>
+              <p class="section-lead">
+                [Free to join: confirm with client]
+              </p>
+            </div>
+
+            <div class="final-cta-actions">
+              <!-- TODO: Replace href="#" with campaign-tagged Google Play URL (e.g., ?utm_source=website&utm_medium=footer_cta&utm_campaign=launch) -->
+              <a
+                href="#"
+                class="play-badge"
+                aria-label="Get TRUSS on Google Play"
+                data-play-link
+              >
+                <img
+                  src="/assets/img/google-play-mark.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  class="play-badge-icon"
+                  aria-hidden="true"
+                />
+                <span class="play-badge-text">
+                  <span class="play-badge-eyebrow">GET IT ON</span>
+                  <span class="play-badge-store">Google Play</span>
+                </span>
+              </a>
+
+              <div class="qr-card" aria-label="Scan QR code to open TRUSS on Google Play">
+                <div class="qr-frame">
+                  <img
+                    src="/assets/img/truss-qr-placeholder.svg"
+                    alt="Placeholder QR code to download TRUSS on Google Play"
+                    width="48"
+                    height="48"
+                  />
+                </div>
+                <div class="qr-copy">
+                  <span class="qr-title">Scan on Android</span>
+                  <span class="qr-caption">[PLACEHOLDER QR]</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================================
+         10. FOOTER (Quiet Near-Black Ground with Legal Links)
+         ==================================================================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="./index.html" class="wordmark">TRUSS</a>
+            <p class="footer-tagline">Built behind the scenes.</p>
+            <p class="footer-tagline">Portfolio and Crew app for event professionals.</p>
+          </div>
+
+          <div class="footer-nav-group">
+            <h2 class="footer-heading">Explore</h2>
+            <ul class="footer-links">
+              <li><a href="#benefits">Benefits</a></li>
+              <li><a href="#how-it-works">How It Works</a></li>
+              <li><a href="#who-it-is-for">Who It's For</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-nav-group">
+            <h2 class="footer-heading">Legal &amp; Support</h2>
+            <ul class="footer-links">
+              <li><a href="./privacy.html">Privacy Policy</a></li>
+              <li><a href="./terms.html">Terms of Service</a></li>
+              <li><a href="./delete-account.html">Delete Account</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© [PLACEHOLDER: Year] [PLACEHOLDER: Developer Legal Name]. All rights reserved.</p>
+          <p>Google Play and the Google Play logo are trademarks of Google LLC.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/assets/js/main.js" defer></script>
+  </body>
+</html>
