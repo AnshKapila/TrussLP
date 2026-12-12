@@ -1,10 +1,10 @@
 /* ==========================================================================
-   TRUSS Design Tokens (Placeholder Brand System — Palette-Swappable)
+   TRUSS Design Tokens (Placeholder Brand System - Palette-Swappable)
    Edit values here to update colors, typography, and spacing site-wide.
    ========================================================================== */
 
 :root {
-  /* Color Palette — Near-Black, Crisp White, One Red Accent */
+  /* Color Palette - Near-Black, Crisp White, One Red Accent */
   --color-bg-dark: #0b0b0c;
   --color-surface-dark: #141417;
   --color-surface-dark-elevated: #1c1c21;
@@ -28,6 +28,11 @@
   --color-accent-subtle-dark: rgba(200, 30, 30, 0.14);
   --color-accent-subtle-light: rgba(200, 30, 30, 0.08);
   --color-text-on-accent: #ffffff;
+
+  /* Secondary Surface Tokens (Strictly derived from TRUSS near-black, white, and red palette) */
+  --color-community-surface-alt: #f4f4f6;
+  --color-community-surface: #ffffff;
+  --color-community-border: #dcdce2;
 
   /* Semantic Feedback (always paired with explicit text/icon) */
   --color-success-on-light: #166534;
@@ -92,8 +97,9 @@
 
   /* Motion */
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  --duration-fast: 150ms;
-  --duration-base: 200ms;
+  --duration-fast: 160ms;
+  --duration-base: 240ms;
+  --duration-slow: 520ms;
 
   /* Z-Index Layers */
   --z-header: 40;

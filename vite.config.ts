@@ -3,6 +3,8 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 const cleanRoutes: Record<string, string> = {
+  '/mobile-app': '/mobile-app.html',
+  '/community': '/community.html',
   '/privacy': '/privacy.html',
   '/terms': '/terms.html',
   '/delete-account': '/delete-account.html',
@@ -39,6 +41,11 @@ export default defineConfig({
         if (fs.existsSync(distDir) && fs.existsSync(assetsSrc)) {
           fs.cpSync(assetsSrc, assetsDist, {recursive: true, force: true});
         }
+        const srcAssets = path.resolve(__dirname, 'src/assets');
+        const distSrcAssets = path.resolve(distDir, 'src/assets');
+        if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
+          fs.cpSync(srcAssets, distSrcAssets, {recursive: true, force: true});
+        }
       },
     },
   ],
@@ -46,6 +53,8 @@ export default defineConfig({
     rollupOptions: {
       input: {
         index: path.resolve(__dirname, 'index.html'),
+        'mobile-app': path.resolve(__dirname, 'mobile-app.html'),
+        community: path.resolve(__dirname, 'community.html'),
         privacy: path.resolve(__dirname, 'privacy.html'),
         terms: path.resolve(__dirname, 'terms.html'),
         'delete-account': path.resolve(__dirname, 'delete-account.html'),
