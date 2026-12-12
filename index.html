@@ -43,7 +43,9 @@
       {
         "@context": "https://schema.org",
         "@type": "MobileApplication",
+        "@id": "https://truss-placeholder.example/#app",
         "name": "TRUSS",
+        "url": "https://truss-placeholder.example/",
         "operatingSystem": "ANDROID",
         "applicationCategory": "BusinessApplication",
         "description": "Mobile app where event professionals build a verified portfolio and a Crew of people they work with.",
@@ -51,6 +53,94 @@
           "@type": "Organization",
           "name": "[PLACEHOLDER: Developer Legal Name]"
         }
+      }
+    </script>
+
+    <!-- Structured Data (Schema.org FAQPage linked to #faq items) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://truss-placeholder.example/#faq",
+        "url": "https://truss-placeholder.example/#faq",
+        "name": "Common questions about TRUSS",
+        "about": {
+          "@id": "https://truss-placeholder.example/#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "@id": "https://truss-placeholder.example/#faq-item-1",
+            "url": "https://truss-placeholder.example/#faq-item-1",
+            "name": "What is TRUSS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "@id": "https://truss-placeholder.example/#faq-panel-1",
+              "url": "https://truss-placeholder.example/#faq-panel-1",
+              "text": "TRUSS is a mobile app and career home for people who work in events. It lets you organize your live event work into a verified portfolio and maintain a Crew of trusted collaborators you have worked with on real productions."
+            }
+          },
+          {
+            "@type": "Question",
+            "@id": "https://truss-placeholder.example/#faq-item-2",
+            "url": "https://truss-placeholder.example/#faq-item-2",
+            "name": "How does verification work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "@id": "https://truss-placeholder.example/#faq-panel-2",
+              "url": "https://truss-placeholder.example/#faq-panel-2",
+              "text": "When you log a project on TRUSS, you tag the colleagues, planners, or teammates who worked on the same event. Once collaborators confirm your participation and role, your credit carries verified status on your portfolio."
+            }
+          },
+          {
+            "@type": "Question",
+            "@id": "https://truss-placeholder.example/#faq-item-3",
+            "url": "https://truss-placeholder.example/#faq-item-3",
+            "name": "What is a Crew on TRUSS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "@id": "https://truss-placeholder.example/#faq-panel-3",
+              "url": "https://truss-placeholder.example/#faq-panel-3",
+              "text": "Your Crew is your trusted working circle across event disciplines—people you have actually delivered shows with, not random social connections. It makes it simple to stay connected and pull together dependable teams for future gigs."
+            }
+          },
+          {
+            "@type": "Question",
+            "@id": "https://truss-placeholder.example/#faq-item-4",
+            "url": "https://truss-placeholder.example/#faq-item-4",
+            "name": "How much does TRUSS cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "@id": "https://truss-placeholder.example/#faq-panel-4",
+              "url": "https://truss-placeholder.example/#faq-panel-4",
+              "text": "[Free to join: confirm with client]"
+            }
+          },
+          {
+            "@type": "Question",
+            "@id": "https://truss-placeholder.example/#faq-item-5",
+            "url": "https://truss-placeholder.example/#faq-item-5",
+            "name": "Can students or freelancers just starting out use TRUSS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "@id": "https://truss-placeholder.example/#faq-panel-5",
+              "url": "https://truss-placeholder.example/#faq-panel-5",
+              "text": "Yes. TRUSS is built for experienced specialists and newcomers alike—students, interns, and junior crew can document campus events, assistant shifts, and early freelance work to start building verified credits from day one."
+            }
+          },
+          {
+            "@type": "Question",
+            "@id": "https://truss-placeholder.example/#faq-item-6",
+            "url": "https://truss-placeholder.example/#faq-item-6",
+            "name": "How do I delete my TRUSS account or data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "@id": "https://truss-placeholder.example/#faq-panel-6",
+              "url": "https://truss-placeholder.example/#faq-panel-6",
+              "text": "You can request account and data deletion at any time—even without opening the app—via our Delete Account page at https://truss-placeholder.example/delete-account.html."
+            }
+          }
+        ]
       }
     </script>
   </head>
@@ -113,9 +203,10 @@
       <section class="hero section-dark" aria-labelledby="hero-heading">
         <!-- Geometric Truss Structural Backdrop -->
         <svg class="hero-truss-bg" viewBox="0 0 1280 560" preserveAspectRatio="none" fill="none" aria-hidden="true">
-          <path d="M0 44H1280M0 108H1280" stroke="#2A2A31" stroke-width="1" />
-          <path d="M0 108L64 44L128 108L192 44L256 108L320 44L384 108L448 44L512 108L576 44L640 108L704 44L768 108L832 44L896 108L960 44L1024 108L1088 44L1152 108L1216 44L1280 108" stroke="#232329" stroke-width="1" />
-          <polygon points="1088,44 1152,108 1216,44" fill="#C81E1E" fill-opacity="0.12" />
+          <path class="truss-rails" d="M0 44H1280M0 108H1280" stroke="#2A2A31" stroke-width="1" />
+          <path class="truss-bracing" d="M0 108L64 44L128 108L192 44L256 108L320 44L384 108L448 44L512 108L576 44L640 108L704 44L768 108L832 44L896 108L960 44L1024 108L1088 44L1152 108L1216 44L1280 108" stroke="#2A2A31" stroke-width="1" />
+          <polygon class="truss-accent-node" points="1088,44 1152,108 1216,44" fill="#C81E1E" fill-opacity="0.16" />
+          <polygon class="truss-accent-node" points="64,44 128,108 0,108" fill="#C81E1E" fill-opacity="0.1" />
         </svg>
 
         <div class="container hero-grid">
@@ -583,7 +674,7 @@
           </div>
 
           <div class="faq-list">
-            <div class="faq-item">
+            <div class="faq-item" id="faq-item-1">
               <h3>
                 <button
                   type="button"
@@ -606,7 +697,7 @@
               </div>
             </div>
 
-            <div class="faq-item">
+            <div class="faq-item" id="faq-item-2">
               <h3>
                 <button
                   type="button"
@@ -629,7 +720,7 @@
               </div>
             </div>
 
-            <div class="faq-item">
+            <div class="faq-item" id="faq-item-3">
               <h3>
                 <button
                   type="button"
@@ -652,7 +743,7 @@
               </div>
             </div>
 
-            <div class="faq-item">
+            <div class="faq-item" id="faq-item-4">
               <h3>
                 <button
                   type="button"
@@ -673,7 +764,7 @@
               </div>
             </div>
 
-            <div class="faq-item">
+            <div class="faq-item" id="faq-item-5">
               <h3>
                 <button
                   type="button"
@@ -696,7 +787,7 @@
               </div>
             </div>
 
-            <div class="faq-item">
+            <div class="faq-item" id="faq-item-6">
               <h3>
                 <button
                   type="button"

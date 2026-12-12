@@ -54,6 +54,22 @@
      ------------------------------------------------------------------------ */
   const faqTriggers = document.querySelectorAll("[data-faq-trigger]");
 
+  const openFaqFromHash = () => {
+    const hash = window.location.hash.replace(/^#/, "");
+    if (!hash) return;
+    const target = document.getElementById(hash);
+    if (!target) return;
+    const item = target.closest(".faq-item");
+    if (!item) return;
+    const trigger = item.querySelector("[data-faq-trigger]");
+    const panelId = trigger ? trigger.getAttribute("aria-controls") : null;
+    const panel = panelId ? document.getElementById(panelId) : null;
+    if (trigger && panel) {
+      trigger.setAttribute("aria-expanded", "true");
+      panel.hidden = false;
+    }
+  };
+
   faqTriggers.forEach((trigger) => {
     const panelId = trigger.getAttribute("aria-controls");
     const panel = panelId ? document.getElementById(panelId) : null;
@@ -69,6 +85,9 @@
       panel.hidden = expanded;
     });
   });
+
+  openFaqFromHash();
+  window.addEventListener("hashchange", openFaqFromHash);
 
   /* ------------------------------------------------------------------------
      3. Google Play Placeholder Link Notice
