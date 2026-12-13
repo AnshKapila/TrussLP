@@ -47,6 +47,155 @@
   }
 
   /* ------------------------------------------------------------------------
+     1B. Cursor-Led Brand Gradient Tracking (Smooth RAF Lerp + Glass Effect)
+     ------------------------------------------------------------------------ */
+  const prefersReducedMotion =
+    window.matchMedia &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (!prefersReducedMotion && document.body) {
+    const ambientLayer = document.createElement("div");
+    ambientLayer.className = "cursor-ambient-layer";
+    ambientLayer.setAttribute("aria-hidden", "true");
+    document.body.appendChild(ambientLayer);
+    document.body.classList.add("has-cursor-glow");
+
+    let targetX = window.innerWidth * 0.72;
+    let targetY = window.innerHeight * 0.28;
+    let currentX = targetX;
+    let currentY = targetY;
+    let rafId = null;
+
+    const renderCursorGlow = () => {
+      currentX += (targetX - currentX) * 0.14;
+      currentY += (targetY - currentY) * 0.14;
+      document.body.style.setProperty("--cursor-x", `${currentX.toFixed(1)}px`);
+      document.body.style.setProperty("--cursor-y", `${currentY.toFixed(1)}px`);
+
+      if (Math.abs(targetX - currentX) > 0.35 || Math.abs(targetY - currentY) > 0.35) {
+        rafId = window.requestAnimationFrame(renderCursorGlow);
+      } else {
+        rafId = null;
+      }
+    };
+
+    window.addEventListener(
+      "pointermove",
+      (event) => {
+        targetX = event.clientX;
+        targetY = event.clientY;
+        if (!rafId) {
+          rafId = window.requestAnimationFrame(renderCursorGlow);
+        }
+      },
+      { passive: true }
+    );
+  }
+
+  /* ------------------------------------------------------------------------
+     1C. Sticky Scroll-Progress How It Works (01 -> 02 -> 03 Loading Bar)
+     ------------------------------------------------------------------------ */
+  const howSection = document.querySelector("[data-how-section]");
+  const howRunway = document.querySelector("[data-how-runway]");
+
+  if (howSection && howRunway) {
+    const stepCards = Array.from(howSection.querySelectorAll("[data-how-step]"));
+    const milestoneBtns = Array.from(howSection.querySelectorAll("[data-how-milestone]"));
+    const readoutEl = howSection.querySelector("[data-how-readout]");
+
+    const setStepState = (progress) => {
+      const clamped = Math.max(0, Math.min(1, progress));
+      howSection.style.setProperty("--how-progress", clamped.toFixed(4));
+
+      // Thresholds: 01 unlocks immediately (0..1), 02 at 0.34, 03 at 0.70
+      const activeStep = clamped >= 0.7 ? 3 : clamped >= 0.34 ? 2 : 1;
+
+      stepCards.forEach((card, idx) => {
+        const stepNum = idx + 1;
+        const unlocked = stepNum <= activeStep;
+        const isCurrent = stepNum === activeStep;
+        card.classList.toggle("is-unlocked", unlocked);
+        card.classList.toggle("is-current", isCurrent);
+
+        const statusEl = card.querySelector("[data-step-status]");
+        if (statusEl) {
+          if (stepNum < activeStep) {
+            statusEl.textContent = "Complete";
+          } else if (isCurrent) {
+            statusEl.textContent = "Active";
+          } else {
+            statusEl.textContent = "Scroll to unlock";
+          }
+        }
+      });
+
+      milestoneBtns.forEach((btn, idx) => {
+        const stepNum = idx + 1;
+        btn.classList.toggle("is-reached", stepNum <= activeStep);
+        btn.classList.toggle("is-current", stepNum === activeStep);
+        btn.setAttribute("aria-pressed", String(stepNum === activeStep));
+      });
+
+      if (readoutEl) {
+        readoutEl.textContent = `0${activeStep} / 03`;
+      }
+    };
+
+    const isDesktopSticky = () =>
+      window.innerWidth >= 960 && !prefersReducedMotion;
+
+    const updateHowOnScroll = () => {
+      if (!isDesktopSticky()) {
+        howRunway.classList.remove("is-scroll-bound");
+        setStepState(1);
+        return;
+      }
+
+      howRunway.classList.add("is-scroll-bound");
+      const rect = howRunway.getBoundingClientRect();
+      const headerHeight = 72;
+      const scrollableDistance = Math.max(1, rect.height - (window.innerHeight - headerHeight));
+      const scrolled = Math.max(0, headerHeight - rect.top);
+      const ratio = scrolled / scrollableDistance;
+      // Add a small baseline fill (0.12) once in view so Step 01 feels immediately alive
+      const visualProgress = rect.top > window.innerHeight * 0.85 ? 0.08 : Math.max(0.14, Math.min(1, ratio));
+      setStepState(visualProgress);
+    };
+
+    milestoneBtns.forEach((btn, idx) => {
+      btn.addEventListener("click", () => {
+        if (!isDesktopSticky()) {
+          setStepState(idx === 0 ? 0.18 : idx === 1 ? 0.52 : 1);
+          return;
+        }
+        const rect = howRunway.getBoundingClientRect();
+        const runwayTop = window.scrollY + rect.top - 72;
+        const scrollableDistance = Math.max(1, rect.height - (window.innerHeight - 72));
+        const targetFraction = idx === 0 ? 0.08 : idx === 1 ? 0.52 : 0.96;
+        window.scrollTo({
+          top: runwayTop + scrollableDistance * targetFraction,
+          behavior: "smooth",
+        });
+      });
+    });
+
+    let howTicking = false;
+    const onScrollOrResize = () => {
+      if (!howTicking) {
+        howTicking = true;
+        window.requestAnimationFrame(() => {
+          updateHowOnScroll();
+          howTicking = false;
+        });
+      }
+    };
+
+    updateHowOnScroll();
+    window.addEventListener("scroll", onScrollOrResize, { passive: true });
+    window.addEventListener("resize", onScrollOrResize, { passive: true });
+  }
+
+  /* ------------------------------------------------------------------------
      2. Mobile Navigation Drawer
      ------------------------------------------------------------------------ */
   const menuToggle = document.querySelector("[data-menu-toggle]");
@@ -89,7 +238,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. Interactive Benefit Cards (Hover on Desktop, Tap/Keyboard Toggle on Touch)
+     3. Interactive Benefit Cards & Category Hover Cards (Touch/Keyboard Toggle)
      ------------------------------------------------------------------------ */
   const benefitCards = document.querySelectorAll("[data-benefit-card]");
 
@@ -104,6 +253,17 @@
         event.preventDefault();
         const isExpanded = card.classList.toggle("is-expanded");
         card.setAttribute("aria-expanded", String(isExpanded));
+      }
+    });
+  });
+
+  const categoryCards = document.querySelectorAll("[data-category-card]");
+  categoryCards.forEach((card) => {
+    card.addEventListener("click", () => {
+      const wasActive = card.classList.contains("is-active");
+      categoryCards.forEach((other) => other.classList.remove("is-active"));
+      if (!wasActive) {
+        card.classList.add("is-active");
       }
     });
   });
